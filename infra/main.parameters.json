@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "${AZURE_LOCATION}"
+    },
+    "environmentName": {
+      "value": "${AZURE_ENV_NAME}"
+    },
+    "containerAppName": {
+      "value": "${AZURE_CONTAINER_APP_NAME=ca-argus}"
+    },
+    "azurePrincipalId": {
+      "value": "${AZURE_PRINCIPAL_ID}"
+    },
+    "azureOpenaiEndpoint": {
+      "value": "${AZURE_OPENAI_ENDPOINT}"
+    },
+    "azureOpenaiKey": {
+      "value": "${AZURE_OPENAI_KEY}"
+    },
+    "azureOpenaiModelDeploymentName": {
+      "value": "${AZURE_OPENAI_MODEL_DEPLOYMENT_NAME}"
+    }
+  }
+}
